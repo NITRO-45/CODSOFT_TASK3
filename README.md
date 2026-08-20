@@ -1,4 +1,4 @@
-# CODSOFT Task 3 - Face Detection
+# CODSOFT Task 3 - Face Detection And Recognition
 
 A simple image-based face detection program using OpenCV
 and a pretrained Haar Cascade classifier.
